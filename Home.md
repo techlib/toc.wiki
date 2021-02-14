@@ -1,4 +1,4 @@
-Popis fungování:
+# Popis fungování:
 
 Parsovani textoveho souboru obsahu
 
@@ -107,7 +107,7 @@ Jsou urcite problemy pri gramaticke analyze vet:
  Gramatika ceskeho jazyka. Neni to pripravene pro anglicky jazyk.
 
 
-TOC v NTK
+# TOC v NTK
 V NTK beží na: **http://digi-workflow.ntkcz.cz:8082/ntk_toc/home**
 
 zároveň nastaveno zrcadlení na **http://toc.ntkcz.cz/ntk_toc/home**
